@@ -1,0 +1,3 @@
+Show Wikipedia as an old approach towards the browser experience.
+With Inspect and hard reload the site the network tab will be refetching the entire data everytime.
+Show Youtube as an newere browser SPA
